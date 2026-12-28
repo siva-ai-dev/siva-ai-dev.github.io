@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siva Nagendra Cherakanuru: project demos</title>
+<meta name="description" content="Short demo videos of BlastPath, OpsVerity and Faultline.">
+<style>
+:root { color-scheme: light dark; --bg: #fff; --text: #1b2430; --soft: #596575; --link: #1d56b8; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0d131c; --text: #e6ebf2; --soft: #9aa7b8; --link: #7fb0ff; } }
+body { margin: 0 auto; max-width: 820px; padding: 40px 20px; background: var(--bg); color: var(--text); font: 17px/1.55 system-ui, sans-serif; }
+h1 { margin: 0; font-size: 30px; line-height: 1.2; }
+h2 { margin: 0; font-size: 23px; }
+section { margin-top: 48px; scroll-margin-top: 20px; }
+section p { margin: 6px 0 14px; }
+video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #0d131c; border-radius: 6px; }
+.note { margin-top: 10px; color: var(--soft); font-size: 15px; }
+a { color: var(--link); }
+</style>
+</head>
+<body>
+<header>
+<h1>Siva Nagendra Cherakanuru</h1>
+<p>Python &amp; AI Engineer. Short demos of three open-source projects.<br>
+<a href="https://github.com/siva-ai-dev">GitHub</a> | <a href="https://www.linkedin.com/in/cherakanuru-siva-nagendra-9a74793b1/">LinkedIn</a></p>
+</header>
+<main>
+<section id="blastpath">
+<h2>BlastPath</h2>
+<p>What can an attacker reach through one bug? BlastPath follows untrusted input through Python Lambda code and compares it with AWS permissions.</p>
+<video controls playsinline preload="none" poster="blastpath.jpg" src="blastpath.mp4" aria-label="BlastPath demo video, silent with captions"></video>
+<p class="note">62 seconds. The attack runs on simulated AWS. No sound. <a href="https://github.com/siva-ai-dev/blastpath">Code on GitHub</a></p>
+</section>
+<section id="opsverity">
+<h2>OpsVerity</h2>
+<p>An AI finds the likely cause of a failure in a Docker application and tests the fix in an isolated copy. A person approves it before anything changes.</p>
+<video controls playsinline preload="none" poster="opsverity.jpg" src="opsverity.mp4" aria-label="OpsVerity demo video, silent with captions"></video>
+<p class="note">57 seconds. Recorded on the open-source app Miniflux, with one setting broken on purpose. No sound. <a href="https://github.com/siva-ai-dev/opsverity">Code on GitHub</a></p>
+</section>
+<section id="faultline">
+<h2>Faultline</h2>
+<p>Four services process orders and one fails. Faultline reads the traces to find the cause, using SQL and hand-written rules.</p>
+<video controls playsinline preload="none" poster="faultline.jpg" src="faultline.mp4" aria-label="Faultline demo video, silent with captions"></video>
+<p class="note">58 seconds. Charts are drawn from recorded incidents, and one wrong diagnosis is included. No sound. <a href="https://github.com/siva-ai-dev/faultline">Code on GitHub</a></p>
+</section>
+</main>
+</body>
+</html>
